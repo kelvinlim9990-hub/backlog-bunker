@@ -15,6 +15,7 @@ function App() {
 
   return (
     <div>
+      <p className="count">Total games: {games.length}</p>
       <select value={platform} onChange={(e) => setPlatform(e.target.value)}>
         <option value="All">All</option>
         <option value="Switch">Switch</option>
