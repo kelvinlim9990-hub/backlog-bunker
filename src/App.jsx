@@ -7,6 +7,9 @@ function App() {
     { title: "Balatro", platform: "Switch", rating: 5, image: "/images/balatro.jpg" },
     { title: "Dave the Diver", platform: "PC", rating: 5, image: "/images/davethediver.jpg" },
     { title: "God of War Ragnarök", platform: "PS5", rating: 5, image: "/images/gow.jpg" },
+    { title: "Call of Duty", platform: "PC", rating: 4, image: "/images/cod.jpg" },
+    { title: "Forza Horizon 4", platform: "PC", rating: 5, image: "/images/forza horizon 4.jpg" },
+    { title: "Dead Frontier 2", platform: "PC", rating: 4, image: "/images/df2.jpg" },
   ]);
   const [platform, setPlatform] = useState("All");
 
