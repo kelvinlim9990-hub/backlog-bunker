@@ -8,10 +8,21 @@ function App() {
     { title: "Dave the Diver", platform: "PC", rating: 5, image: "/images/davethediver.jpg" },
     { title: "God of War Ragnarök", platform: "PS5", rating: 5, image: "/images/gow.jpg" },
   ]);
+  const [platform, setPlatform] = useState("All");
+
+  const shownGames = games.filter((game) => platform === "All" || game.platform === platform);
+
 
   return (
     <div>
-      {games.map((game) => (
+      <select value={platform} onChange={(e) => setPlatform(e.target.value)}>
+        <option value="All">All</option>
+        <option value="Switch">Switch</option>
+        <option value="PC">PC</option>
+        <option value="PS5">PS5</option>
+      </select>
+
+      {shownGames.map((game) => (
         <Game
           key={game.title}
           image={game.image}
