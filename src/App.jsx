@@ -17,24 +17,28 @@ function App() {
 
 
   return (
-    <div>
-      <p className="count">Total games: {games.length}</p>
+    <div className="app">
+      <header>
+        <h1>Vapor Vault V2</h1>
+        <p className="count">Total games: {games.length}</p>
+      </header>
       <select value={platform} onChange={(e) => setPlatform(e.target.value)}>
         <option value="All">All</option>
         <option value="Switch">Switch</option>
         <option value="PC">PC</option>
         <option value="PS5">PS5</option>
       </select>
-
-      {shownGames.map((game) => (
-        <Game
-          key={game.title}
-          image={game.image}
-          title={game.title}
-          platform={game.platform}
-          rating={game.rating}
-        />
-      ))}
+      <div className="grid">
+        {shownGames.map((game) => (
+          <Game
+            key={game.title}
+            image={game.image}
+            title={game.title}
+            platform={game.platform}
+            rating={game.rating}
+          />
+        ))}
+      </div>
     </div>
   );
 }
