@@ -1,4 +1,4 @@
-# Vapor Vault
+# backlog-bunker
 
 A game collection tracker built with React and Vite.
 
@@ -10,7 +10,7 @@ A game collection tracker built with React and Vite.
 
 ## Screenshot
 
-![Vapor Vault](public/images/screenshot.png)
+![backlog-bunker](public/images/screenshot.png)
 
 ## Run it
 
