@@ -19,7 +19,7 @@ function App() {
   return (
     <div className="app">
       <header>
-        <h1>Vapor Vault V2</h1>
+        <h1>backlog-bunker</h1>
         <p className="count">Total games: {games.length}</p>
       </header>
       <select value={platform} onChange={(e) => setPlatform(e.target.value)}>
